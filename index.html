@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Trails: Celebrating 25 Years of STCET</title>
+    <link rel="stylesheet" href="output.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"
+        integrity="sha512-wOeEC+9qERAzhliwBFPDb6t8TiFFxdxG8vhK/Ygs7TuC44bpg8pg/X2/U/u+0X4fK05wb9id1EIipnF02+CFQw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+        integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>STCET</h2>
+                <span>Legacy Trails</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#videos" class="nav-link">Videos</a></li>
+                <!-- <li><a href="#contributions" class="nav-link">Contributions</a></li> -->
+                <!-- <li><a href="#faculty" class="nav-link">Faculty</a></li> -->
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text flex flex-col items-center justify-center gap-8">
+                <h1 class="hero-title text-center">Legacy Trails: Celebrating 25 Years of STCET</h1>
+                <h2 class="hero-subtitle">Through Students' Lens</h2>
+                <p class="hero-description">Inter-Departmental Wall Magazine Competition celebrating our engineering
+                    excellence journey</p>
+                <button class="cta-button">Explore Our Journey</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About STCET & Legacy Trails</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-card">
+                        <h3>Our College History</h3>
+                        <p>St. Thomas' College of Engineering & Technology was established on August 29, 2000, with a
+                            vision to provide quality technical education. Over 25 years, we have grown from a small
+                            institution to a premier engineering college, producing thousands of skilled engineers who
+                            contribute to society globally.</p>
+                        <p>Our journey reflects innovation, dedication, and excellence in engineering education,
+                            fostering creativity and technical expertise among students.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Legacy Trails Initiative</h3>
+                        <p>Legacy Trails is our special inter-departmental wall magazine and website project, created to
+                            commemorate 25 years of STCET's excellence. This initiative brings together students from
+                            all departments to showcase their creativity, technical skills, and perspectives on our
+                            college's remarkable journey.</p>
+                        <p>Through articles, poems, artwork, and digital content, students express their connection to
+                            STCET's legacy and vision for the future.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <p class="section-subtitle">Memories captured through 25 years</p>
+
+            <div class="gallery-tabs">
+                <button class="tab-btn active" data-category="batch">Batch Photos</button>
+                <button class="tab-btn" data-category="events">Events & Competitions</button>
+                <!-- <button class="tab-btn" data-category="magazine">Wall Magazine</button> -->
+                <button class="tab-btn" data-category="behind">Behind the Scenes</button>
+            </div>
+            <div class="h-[60vh] w-full">
+                <!-- Batch Photos -->
+                <div class="gallery-item batch active" data-year="2016">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/1.jpg" alt=""
+                                    class="w-full h-full object-center object-cover"></div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/2.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/3.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/4.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/4.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/5.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/6.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/7.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/8.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/9.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/10.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/11.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/12.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/13.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/14.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/15.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/16.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/17.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/18.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/19.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/20.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/21.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/22.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/23.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/24.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/25.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/26.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/27.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/28.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/29.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/30.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/31.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/32.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/33.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/34.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/35.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/36.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/37.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/38.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/39.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/40.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/41.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/42.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./BATCH PHOTOS/43.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <!-- <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div> -->
+                        </div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+
+                <!-- Events & Competitions -->
+                <div class="gallery-item events" data-event="cultural">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="./events/1.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/2.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/3.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/4.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <!-- <div class="swiper-slide"><img src="./events/5.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div> -->
+                            <div class="swiper-slide"><img src="./events/6.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/7.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/8.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/9.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/10.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <!-- <div class="swiper-slide"><img src="./events/21.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div> -->
+                            <div class="swiper-slide"><img src="./events/20.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/19.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/20.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/23.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/24.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/25.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/26.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/27.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/28.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/29.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/30.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/31.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/32.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/33.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/34.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/35.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/36.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/37.JPG" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/38.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/39.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/40.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/41.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/42.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/43.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/44.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/45.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/46.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./events/47.jpg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <!-- <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div> -->
+                        </div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+
+                <!-- Wall Magazine -->
+                
+
+                <!-- Behind the Scenes -->
+                <div class="gallery-item behind" data-activity="creation">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="./behind the scenes/1.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./behind the scenes/2.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./behind the scenes/3.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./behind the scenes/4.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./behind the scenes/5.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./behind the scenes/6.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./behind the scenes/7.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./behind the scenes/8.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="./behind the scenes/9.jpeg" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            <!-- </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div>
+                            <div class="swiper-slide"><img src="" alt=""
+                                    class="w-full h-full object-center object-cover">
+                            </div> -->
+                        </div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Video Memories Section -->
+    <section id="videos" class="videos-section">
+        <div class="container">
+            <h2 class="section-title">Video Memories</h2>
+            <p class="section-subtitle">25 years captured in motion</p>
+
+            <div class="videos-grid grid grid-rows-2 grid-cols-2">
+                <div class="video-card">
+                    <div class="video-player">
+                        <div class="video-placeholder">
+                            <i class="fas fa-running"></i>
+                            <span>Sports Day Highlights</span>
+                        </div>
+                        <div class="play-overlay" data-video="sports-day">
+                            <div class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Annual Sports Day</h4>
+                        <p>Exciting moments from inter-department competitions</p>
+                        <span class="video-duration">5:45</span>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-player">
+                        <div class="video-placeholder">
+                            <i class="fas fa-theater-masks"></i>
+                            <span>Old memories</span>
+                        </div>
+                        <div class="play-overlay" data-video="Old memories">
+                            <div class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Old memories</h4>
+                        <p>Student and Teacher memories</p>
+                        <span class="video-duration">8:20</span>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-player">
+                        <div class="video-placeholder">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Batch video</span>
+                        </div>
+                        <div class="play-overlay" data-video="Batch">
+                            <div class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Batch videos</h4>
+                        <p>Batch video from 2004-2025</p>
+                        <span class="video-duration">6:15</span>
+                    </div>
+                </div>
+                
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Contributions Section -->
+    
+    <!-- Faculty & Alumni Messages Section -->
+    
+
+    <!-- Credits Section -->
+    <section id="credits" class="credits-section">
+        <div class="container">
+            <div class="credits-content">
+                <div class="gratitude-section">
+                    <div class="thank-you-card">
+                        <h3>Special Thanks</h3>
+                        <div class="gratitude-content">
+                            <p>We extend our heartfelt gratitude to all faculty members, alumni, and current students
+                                who contributed to this Legacy Trails project. Your stories, memories, and support made
+                                this celebration of STCET's 25-year journey possible.</p>
+                            <p>Special appreciation goes to the management for their continuous support and vision in
+                                making STCET a premier engineering institution.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Legacy Trails</h3>
+                </div>
+                <div class="footer-section text-center">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#videos">Videos</a></li>
+                        <!-- <li><a href="#contributions">Contributions</a></li> -->
+                        <!-- <li><a href="#faculty">Faculty</a></li> -->
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/19a811cKqs/" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <!-- <a href="#" target="_blank"><i class="&#127760;"></i></a> -->
+                        <a href="https://www.linkedin.com/school/st.-thomas%27-college-of-engineering-&-technology-122/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.linkedin.com/school/st.-thomas%27-college-of-engineering-&-technology-122/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <!-- <div id="lightbox" class="lightbox-modal hidden">
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <div class="lightbox-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-image"></i>
+                    <span>Photo Preview</span>
+                </div>
+            </div>
+            <div class="lightbox-info">
+                <h3>Photo Title</h3>
+                <p>Photo description</p>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="video-modal hidden items-center justify-center">
+        <div class="video-modal-content max-w-[70vw] max-h-[80vh] w-auto h-auto flex justify-center items-center">
+            <button class="video-close absolute top-3 right-3 z-999">&times;</button>
+            <div class="video-player-container w-auto h-auto rounded-4xl relative overflow-hidden"></div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top hidden">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
